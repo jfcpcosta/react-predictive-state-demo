@@ -29,6 +29,7 @@ export function ReduxDemo() {
 				current={s.light}
 				lastEvent={s.lastEvent}
 				history={s.history}
+				engine="redux"
 			/>
 		</div>
 	);

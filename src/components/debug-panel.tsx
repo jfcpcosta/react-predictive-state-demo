@@ -9,13 +9,21 @@ export function DebugPanel(props: {
 	current: string;
 	lastEvent: string | null;
 	history: DebugEntry[];
+	engine?: "local" | "redux" | "xstate";
 }) {
-	const { title, current, lastEvent, history } = props;
+	const { title, current, lastEvent, history, engine } = props;
 
 	return (
 		<div className="rounded-2xl border border-slate-200 bg-white shadow-sm">
 			<div className="border-b border-slate-100 p-5">
-				<div className="text-lg font-bold text-slate-900">{title}</div>
+				<div className="flex items-center justify-between gap-3">
+					<div className="text-lg font-bold text-slate-900">{title}</div>
+					{engine && (
+						<span className="rounded-full bg-slate-100 px-2.5 py-1 text-xs font-semibold text-slate-700">
+							engine: {engine}
+						</span>
+					)}
+				</div>
 				<div className="text-sm text-slate-600">
 					Observabilidade para explicar o modelo.
 				</div>

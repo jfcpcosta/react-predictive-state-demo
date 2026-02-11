@@ -47,6 +47,7 @@ export function LocalStateDemo() {
 				current={light}
 				lastEvent={lastEvent}
 				history={history}
+				engine="local"
 			/>
 		</div>
 	);

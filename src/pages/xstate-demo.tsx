@@ -33,6 +33,7 @@ export function XStateDemo() {
 				current={String(state.value)}
 				lastEvent={state.context.lastEvent}
 				history={state.context.history}
+				engine="xstate"
 			/>
 		</div>
 	);
