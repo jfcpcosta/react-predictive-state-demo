@@ -19,6 +19,10 @@ export function XStateDemo() {
 					title="Semáforo (XState)"
 					light={light}
 					onNext={() => send({ type: "NEXT" })}
+					onNextTwice={() => {
+						send({ type: "NEXT" });
+						send({ type: "NEXT" });
+					}}
 					onReset={() => send({ type: "RESET" })}
 					onGoGreen={() => send({ type: "GO_GREEN" })}
 				/>

@@ -2,6 +2,7 @@ import { useDispatch, useSelector } from "react-redux";
 import { DebugPanel } from "../components/debug-panel";
 import { TrafficLightView } from "../components/traffic-light-view";
 import { reduxLightActions } from "../state/redux-light-slice";
+import { nextTwiceBugThunk } from "../state/redux-thunks";
 import type { AppDispatch, RootState } from "../state/store";
 
 export function ReduxDemo() {
@@ -15,6 +16,7 @@ export function ReduxDemo() {
 					title="Semáforo (Redux)"
 					light={s.light}
 					onNext={() => dispatch(reduxLightActions.nextPressed())}
+					onNextTwice={() => dispatch(nextTwiceBugThunk())}
 					onReset={() =>
 						dispatch(reduxLightActions.resetPressed({ note: "voltar a RED" }))
 					}

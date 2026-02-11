@@ -26,6 +26,11 @@ export function LocalStateDemo() {
 						record("NEXT");
 						setLight((l) => nextLight(l));
 					}}
+					onNextTwice={() => {
+						record("NEXT x2");
+						setLight((l) => nextLight(l));
+						setLight((l) => nextLight(l));
+					}}
 					onReset={() => {
 						record("RESET", "voltar a RED");
 						setLight("red");

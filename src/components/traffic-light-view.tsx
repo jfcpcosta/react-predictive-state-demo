@@ -13,8 +13,9 @@ export function TrafficLightView(props: {
 	onNext(): void;
 	onReset(): void;
 	onGoGreen(): void;
+	onNextTwice(): void;
 }) {
-	const { title, light, onNext, onReset, onGoGreen } = props;
+	const { title, light, onNext, onReset, onGoGreen, onNextTwice } = props;
 
 	return (
 		<div className="rounded-2xl border border-slate-200 bg-white shadow-sm">
@@ -62,6 +63,14 @@ export function TrafficLightView(props: {
 								onClick={onNext}
 							>
 								NEXT
+							</button>
+							<button
+								type="button"
+								className="rounded-xl border border-slate-200 bg-white px-4 py-2 text-sm font-semibold text-slate-900 hover:bg-slate-50"
+								onClick={onNextTwice}
+								title="Simula clique duplo"
+							>
+								NEXT x2
 							</button>
 							<button
 								type="button"
