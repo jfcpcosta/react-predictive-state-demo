@@ -39,6 +39,17 @@ const slice = createSlice({
 
 			state.light = "red";
 		},
+		goGreenPressed(state) {
+			state.lastEvent = "GO_GREEN";
+			state.history.push({
+				ts: Date.now(),
+				event: "GO_GREEN",
+				note: "FORÇAR para verde (modelo permissivo)",
+			});
+
+			// Isto é propositado: viola o workflow
+			state.light = "green";
+		},
 	},
 });
 

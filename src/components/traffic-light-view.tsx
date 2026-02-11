@@ -12,8 +12,9 @@ export function TrafficLightView(props: {
 	light: Light;
 	onNext(): void;
 	onReset(): void;
+	onGoGreen(): void;
 }) {
-	const { title, light, onNext, onReset } = props;
+	const { title, light, onNext, onReset, onGoGreen } = props;
 
 	return (
 		<div className="rounded-2xl border border-slate-200 bg-white shadow-sm">
@@ -68,6 +69,14 @@ export function TrafficLightView(props: {
 								onClick={onReset}
 							>
 								RESET
+							</button>
+							<button
+								type="button"
+								className="rounded-xl border border-amber-200 bg-amber-50 px-4 py-2 text-sm font-semibold text-amber-900 hover:bg-amber-100"
+								onClick={onGoGreen}
+								title="Evento inválido para este workflow"
+							>
+								GO_GREEN (inválido)
 							</button>
 						</div>
 						<div className="text-xs text-slate-500">

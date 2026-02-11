@@ -30,6 +30,10 @@ export function LocalStateDemo() {
 						record("RESET", "voltar a RED");
 						setLight("red");
 					}}
+					onGoGreen={() => {
+						record("GO_GREEN", "FORÇAR para verde (modelo permissivo)");
+						setLight("green");
+					}}
 				/>
 			</div>
 

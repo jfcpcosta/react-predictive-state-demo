@@ -18,6 +18,7 @@ export function ReduxDemo() {
 					onReset={() =>
 						dispatch(reduxLightActions.resetPressed({ note: "voltar a RED" }))
 					}
+					onGoGreen={() => dispatch(reduxLightActions.goGreenPressed())}
 				/>
 			</div>
 

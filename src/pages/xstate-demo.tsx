@@ -20,6 +20,7 @@ export function XStateDemo() {
 					light={light}
 					onNext={() => send({ type: "NEXT" })}
 					onReset={() => send({ type: "RESET" })}
+					onGoGreen={() => send({ type: "GO_GREEN" })}
 				/>
 			</div>
 

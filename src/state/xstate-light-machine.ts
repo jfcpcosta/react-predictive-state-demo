@@ -6,7 +6,7 @@ type Ctx = {
 	history: DebugEntry[];
 };
 
-type Ev = { type: "NEXT" } | { type: "RESET" };
+type Ev = { type: "NEXT" } | { type: "RESET" } | { type: "GO_GREEN" };
 
 function rec(event: string, note?: string): DebugEntry {
 	return { ts: Date.now(), event, note };
@@ -26,6 +26,16 @@ export const lightMachine = setup({
 				history: ({ context }) => [
 					...context.history,
 					rec("RESET", "voltar a RED"),
+				],
+			}),
+		},
+		GO_GREEN: {
+			// Sem target = sem transição. Contrato diz: "ignora".
+			actions: assign({
+				lastEvent: () => "GO_GREEN",
+				history: ({ context }) => [
+					...context.history,
+					rec("GO_GREEN", "IGNORED (sem transição definida)"),
 				],
 			}),
 		},
