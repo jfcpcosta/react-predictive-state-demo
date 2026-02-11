@@ -125,7 +125,7 @@ Quando o exemplo é simples, o modelo fica óbvio.
 
 ## Apresentação
 
-<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://embed.figma.com/slides/TG1wRM14n1dLBbPDvRLPDw/Gest%C3%A3o-de-Estado-Preditiva-em-Aplica%C3%A7%C3%B5es-Frontend?node-id=7-1144&embed-host=share" allowfullscreen></iframe>
+[Link da apresentação](https://www.figma.com/deck/TG1wRM14n1dLBbPDvRLPDw/Gest%C3%A3o-de-Estado-Preditiva-em-Aplica%C3%A7%C3%B5es-Frontend?node-id=7-1144&t=MpWUQHLlr9J30mUB-1)
 
 ---
 
